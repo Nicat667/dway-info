@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>D-Way — İntizam bir seçimdir</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,300&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <a href="#" class="nav-logo">D<span>-</span>way</a>
+    <ul class="nav-links">
+      <li><a href="#features">Xüsusiyyətlər</a></li>
+      <li><a href="#community">İcma</a></li>
+      <li><a href="#team">Komanda</a></li>
+      <li><a href="#roadmap">Road Map</a></li>
+    </ul>
+    <a href="#download" class="nav-cta">Yüklə</a>
+    <button class="nav-burger" id="burger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#features" class="mm-link">Xüsusiyyətlər</a></li>
+      <li><a href="#community" class="mm-link">İcma</a></li>
+      <li><a href="#team" class="mm-link">Komanda</a></li>
+      <li><a href="#roadmap" class="mm-link">Road Map</a></li>
+      <li><a href="#download" class="mm-link cta-link">Yüklə</a></li>
+    </ul>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-bg-text">DWAY</div>
+    <div class="hero-content">
+      <div class="hero-badge">v1.0 — İlk MVP</div>
+      <h1 class="hero-title">
+        İntizam<br /><span class="gold">bir seçimdir</span>
+      </h1>
+      <p class="hero-sub">
+        D-Way ilə gündəlik tapşırıqlarını idarə et, vərdişlər qur,
+        AI kouçunla inkişaf et və eyni məqsədli icmaya qoşul.
+      </p>
+      <div class="hero-btns">
+        <a href="#download" class="btn-primary">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 17V3M12 17l-4-4M12 17l4-4"/><path d="M3 21h18"/></svg>
+          Tətbiqi Yüklə
+        </a>
+        <a href="#features" class="btn-outline">Daha çox bil</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-num">6</span><span class="stat-label">Komanda üzvü</span></div>
+        <div class="stat-div"></div>
+        <div class="stat"><span class="stat-num">5</span><span class="stat-label">Əsas funksiya</span></div>
+        <div class="stat-div"></div>
+        <div class="stat"><span class="stat-num">AI</span><span class="stat-label">Kouç dəstəyi</span></div>
+      </div>
+    </div>
+    <div class="hero-phone">
+      <div class="phone-frame">
+        <div class="phone-notch"></div>
+        <div class="phone-screen">
+          <div class="mock-greeting">Axşamınız xeyir</div>
+          <div class="mock-name">Salam 👋</div>
+          <div class="mock-banner">⚡ Hər gün bir addım irəli at, geri baxma.</div>
+          <div class="mock-stats">
+            <div class="ms-card blue">
+              <span class="ms-num">0</span>
+              <span class="ms-lbl">Tamamlanan</span>
+            </div>
+            <div class="ms-card teal">
+              <span class="ms-num">1</span>
+              <span class="ms-lbl">Tapshiriq</span>
+            </div>
+            <div class="ms-card purple">
+              <span class="ms-num">0</span>
+              <span class="ms-lbl">Vərdiş</span>
+            </div>
+          </div>
+          <div class="mock-progress-label">Bugünkü progress <span>0%</span></div>
+          <div class="mock-bar"><div class="mock-bar-fill"></div></div>
+          <div class="mock-tasks-label">Bugünkü tapshiriqlər <span>⊕</span></div>
+          <div class="mock-task-item">☐ Kitab oxu</div>
+          <div class="mock-task-item">☐ İdman et</div>
+        </div>
+        <div class="phone-nav">
+          <span class="pn-item active">🏠</span>
+          <span class="pn-item">✓</span>
+          <span class="pn-item">✦</span>
+          <span class="pn-item">📋</span>
+          <span class="pn-item">👥</span>
+          <span class="pn-item">👤</span>
+        </div>
+      </div>
+      <div class="phone-glow"></div>
+    </div>
+    <div class="hero-scroll">
+      <span>Aşağı yönləndir</span>
+      <div class="scroll-arrow">↓</div>
+    </div>
+  </section>
+
+  <!-- PROBLEM -->
+  <section class="problems" id="problem">
+    <div class="container">
+      <div class="section-tag">Problem</div>
+      <h2 class="section-title">Gənclərin üzləşdiyi<br /><span class="gold">3 əsas çətin</span></h2>
+      <div class="problems-grid">
+        <div class="problem-card" data-delay="0">
+          <div class="pc-num">01</div>
+          <div class="pc-icon">⚖️</div>
+          <h3>Balans pozulması</h3>
+          <p>İş, təhsil və şəxsi həyat balansının pozulması — hər şeyi eyni vaxtda idarə etmək çox çətindir.</p>
+        </div>
+        <div class="problem-card" data-delay="150">
+          <div class="pc-num">02</div>
+          <div class="pc-icon">🎯</div>
+          <h3>Motivasiya çatışmazlığı</h3>
+          <p>Motivasiya və intizam çatışmazlığı — başlamaq asandır, davam etmək isə çətindir.</p>
+        </div>
+        <div class="problem-card" data-delay="300">
+          <div class="pc-num">03</div>
+          <div class="pc-icon">📱</div>
+          <h3>Rəqəmsal distraksiya</h3>
+          <p>Diqqəti yayındıran sonsuz rəqəmsal mühit — sosial media, bildirişlər, məzmun.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="features" id="features">
+    <div class="container">
+      <div class="section-tag">Həll Yolumuz</div>
+      <h2 class="section-title">D-Way ilə nə edə<br /><span class="gold">bilərsən?</span></h2>
+      <div class="features-layout">
+        <div class="features-list">
+
+          <div class="feature-item fi-active" data-screen="home">
+            <div class="fi-icon">🏠</div>
+            <div class="fi-text">
+              <h4>Ana Ekran</h4>
+              <p>Günlük progressini izlə, tapşırıqlarını gör, motivasiya mesajı al. Hər gün bir addım irəli.</p>
+            </div>
+          </div>
+
+          <div class="feature-item" data-screen="tasks">
+            <div class="fi-icon">✅</div>
+            <div class="fi-text">
+              <h4>Tapşıriq & Vərdişlər</h4>
+              <p>Tapşırıqlarını kateqoriyalara böl (iş, sağlamlıq, öyrənmə), vərdişlər qur, tamamlananları izlə.</p>
+            </div>
+          </div>
+
+          <div class="feature-item" data-screen="coach">
+            <div class="fi-icon">✦</div>
+            <div class="fi-text">
+              <h4>D-way AI Kouç</h4>
+              <p>GPT ilə işləyən şəxsi inkişaf kouçun. Motivasiya al, günü planla, hədəf qoy, vərdiş məsləhəti al.</p>
+            </div>
+          </div>
+
+          <div class="feature-item" data-screen="community">
+            <div class="fi-icon">👥</div>
+            <div class="fi-text">
+              <h4>İcma</h4>
+              <p>Eyni məqsədli insanlarla bir araya gəl. Motivasiya, məsləhət, vərdiş paylaşımları — real insanlardan.</p>
+            </div>
+          </div>
+
+          <div class="feature-item" data-screen="notes">
+            <div class="fi-icon">📋</div>
+            <div class="fi-text">
+              <h4>Qeydlər</h4>
+              <p>Fikirlərin, hədəflər, refleksiyalar — hər şeyi bir yerdə saxla.</p>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="features-phone-wrap">
+          <div class="features-phone">
+            <div class="fp-notch"></div>
+            <!-- Home screen -->
+            <div class="fp-screen" id="screen-home">
+              <div class="fps-greeting">Axşamınız xeyir</div>
+              <div class="fps-name">Salam</div>
+              <div class="fps-banner">⚡ Hər gün bir addım irəli at, geri baxma.</div>
+              <div class="fps-grid">
+                <div class="fsg blue"><b>0</b><small>Tamamlanan</small></div>
+                <div class="fsg teal"><b>1</b><small>Tapshiriq</small></div>
+                <div class="fsg purple"><b>0</b><small>Vərdiş</small></div>
+              </div>
+              <div class="fps-label">Bugünkü progress <span class="fsp-pct">0%</span></div>
+              <div class="fps-bar"><div class="fps-fill" style="width:0%"></div></div>
+              <div class="fps-label mt">Bugünkü tapshiriqlər <span>⊕</span></div>
+              <div class="fps-task">☐ Kitab oxu</div>
+              <div class="fps-task">☐ İdman et</div>
+              <div class="fps-task">☐ WUF-Hackathon</div>
+            </div>
+            <!-- Tasks screen -->
+            <div class="fp-screen hidden" id="screen-tasks">
+              <div class="fps-header">Tapshiriq & Vərdişlər</div>
+              <div class="fps-tabs">
+                <span class="fstab active">Tapşırıqlar</span>
+                <span class="fstab">Vərdişlər</span>
+              </div>
+              <div class="fps-filter">
+                <span class="fsf active">Hamısı</span>
+                <span class="fsf">Aktiv</span>
+                <span class="fsf">Tamamlanan</span>
+              </div>
+              <div class="fps-task-item"><span class="fsti-cb"></span> Kitab oxu <span class="fsti-tag">Öyrənmə</span></div>
+              <div class="fps-task-item done"><span class="fsti-cb done">✓</span> İdman et <span class="fsti-tag green">Sağlamlıq</span></div>
+              <div class="fps-task-item"><span class="fsti-cb"></span> WUF-Hackathon <span class="fsti-tag yellow">İş</span></div>
+              <div class="fps-task-item done"><span class="fsti-cb done">✓</span> Dərs keç <span class="fsti-tag green">Öyrənmə</span></div>
+            </div>
+            <!-- Coach screen -->
+            <div class="fp-screen hidden" id="screen-coach">
+              <div class="fps-coach-header">
+                <span class="fps-coach-icon">✦</span>
+                <div><div class="fps-coach-title">D-way AI Kouç</div><div class="fps-coach-sub">Şəxsi inkişaf köməkçiniz</div></div>
+              </div>
+              <div class="fps-coach-body">
+                <div class="fps-coach-avatar">✦</div>
+                <div class="fps-coach-name">D-way AI Kouç</div>
+                <div class="fps-coach-desc">Şəxsi inkişaf, motivasiya və planlaşdırma üzrə sizə kömək edəcəm</div>
+                <div class="fps-coach-chips">
+                  <span>Motivasiya ver</span>
+                  <span>Gün planla</span>
+                  <span>Vərdiş məsləhəti</span>
+                  <span>Hədəf qoy</span>
+                </div>
+              </div>
+              <div class="fps-coach-input">Sual verin...</div>
+            </div>
+            <!-- Community screen -->
+            <div class="fp-screen hidden" id="screen-community">
+              <div class="fps-header">İcma <span class="fps-cta-btn">+ Yaz</span></div>
+              <div class="fps-comm-filters">
+                <span class="fcf active">Hamısı</span>
+                <span class="fcf">Motivasiya</span>
+                <span class="fcf">Məsləhət</span>
+              </div>
+              <div class="fps-post">
+                <div class="fsp-user">Aytən M. <span class="fsp-tag">Vərdiş</span></div>
+                <div class="fsp-title">30 günlük oxuma vərdişi — necə başladım</div>
+                <div class="fsp-body">Hər gün yatmazdan əvvəl 20 dəqiqə oxuyuram. 3 həftədir davam edirəm.</div>
+                <div class="fsp-foot">👍 47 💬 2</div>
+              </div>
+              <div class="fps-post">
+                <div class="fsp-user">Rauf A. <span class="fsp-tag orange">Məsləhət</span></div>
+                <div class="fsp-title">Sabah planlaması həyatımı dəyişdi</div>
+                <div class="fsp-body">Hər gecə sabah üçün 3 əsas tapşırıq yazıram. Məhsuldarlığım xeyli artıb.</div>
+                <div class="fsp-foot">👍 83 💬 1</div>
+              </div>
+            </div>
+            <!-- Notes screen -->
+            <div class="fp-screen hidden" id="screen-notes">
+              <div class="fps-header">Qeydlər</div>
+              <div class="fps-note-empty">
+                <div class="fps-note-icon">📋</div>
+                <div>Hələ heç bir qeyd yoxdur.</div>
+                <div class="fps-note-sub">İlk qeydinizi yazın!</div>
+              </div>
+            </div>
+            <div class="fp-nav">
+              <span class="fpn active" data-target="home">🏠<small>Ana</small></span>
+              <span class="fpn" data-target="tasks">✓<small>Tapshiriq</small></span>
+              <span class="fpn" data-target="coach">✦<small>Kouç</small></span>
+              <span class="fpn" data-target="notes">📋<small>Qeyd</small></span>
+              <span class="fpn" data-target="community">👥<small>İcma</small></span>
+            </div>
+          </div>
+          <div class="fp-glow"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMMUNITY -->
+  <section class="community-section" id="community">
+    <div class="container">
+      <div class="comm-inner">
+        <div class="comm-left">
+          <div class="section-tag">İcma</div>
+          <h2 class="section-title">Real insanlar,<br /><span class="gold">Real inkişaf</span></h2>
+          <p class="comm-desc">
+            D-Way icması eyni məqsədli insanları bir araya gətirir.
+            Motivasiya paylaş, məsləhət al, vərdişlərini göstər — onlayn
+            görüşlər, offline tədbirlər.
+          </p>
+          <div class="comm-facts">
+            <div class="cf-item">
+              <div class="cf-icon">📅</div>
+              <div>
+                <strong>İlk Tədbirimiz</strong>
+                <span>1 Mart 2026 — Fikir Co-Working</span>
+              </div>
+            </div>
+            <div class="cf-item">
+              <div class="cf-icon">🎤</div>
+              <div>
+                <strong>Spikerlər</strong>
+                <span>Şəxsi inkişaf üzrə panel müzakirəsi</span>
+              </div>
+            </div>
+            <div class="cf-item">
+              <div class="cf-icon">🤝</div>
+              <div>
+                <strong>Partnyorlar</strong>
+                <span>Lokal şirkətlərlə endirim & faydalar</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="comm-right">
+          <div class="comm-posts-demo">
+            <div class="cpd-post">
+              <div class="cpd-header">
+                <div class="cpd-avatar" style="background:#3b82f6">A</div>
+                <div>
+                  <div class="cpd-name">Aytən M.</div>
+                  <div class="cpd-time">6 gün əvvəl</div>
+                </div>
+                <div class="cpd-badge">Vərdiş</div>
+              </div>
+              <div class="cpd-title">30 günlük oxuma vərdişi — necə başladım</div>
+              <div class="cpd-body">Hər gün yatmazdan əvvəl 20 dəqiqə oxuyuram. 3 həftədir ardıcıl davam edirəm. İlk həftə çətin idi, amma indi özümdən ayrıla bilmirəm.</div>
+              <div class="cpd-foot"><span>👍 47</span><span>💬 2</span></div>
+            </div>
+            <div class="cpd-post">
+              <div class="cpd-header">
+                <div class="cpd-avatar" style="background:#f59e0b">R</div>
+                <div>
+                  <div class="cpd-name">Rauf A.</div>
+                  <div class="cpd-time">5 gün əvvəl</div>
+                </div>
+                <div class="cpd-badge orange">Məsləhət</div>
+              </div>
+              <div class="cpd-title">Sabah planlaması həyatımı dəyişdi</div>
+              <div class="cpd-body">Hər gecə sabah üçün 3 əsas tapşırıq yazıram. Həftədir bunu edirim və məhsuldarlığım xeyli artıb. Sizi də sınayın!</div>
+              <div class="cpd-foot"><span>👍 83</span><span>💬 1</span></div>
+            </div>
+            <div class="cpd-post">
+              <div class="cpd-header">
+                <div class="cpd-avatar" style="background:#10b981">S</div>
+                <div>
+                  <div class="cpd-name">Sevinc T.</div>
+                  <div class="cpd-time">4 gün əvvəl</div>
+                </div>
+                <div class="cpd-badge green">Öyrənmə</div>
+              </div>
+              <div class="cpd-title">İngilizcə öyrənmək üçün gündəlik rutin</div>
+              <div class="cpd-body">Duolingo 10 dəq + podcast 20 dəq + flashcard 15 dəq. Bu 45 dəqiqəlik rutin 3 aydır mənimdədir. İndi ingilis filmlərini altyazısız izləyirəm.</div>
+              <div class="cpd-foot"><span>👍 124</span><span>💬 2</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMPETITORS -->
+  <section class="competitors" id="compare">
+    <div class="container">
+      <div class="section-tag">Fərqimiz</div>
+      <h2 class="section-title">Rəqiblərdən niyə<br /><span class="gold">fərqliyik?</span></h2>
+      <div class="compare-table-wrap">
+        <table class="compare-table">
+          <thead>
+            <tr>
+              <th>Xüsusiyyətlər</th>
+              <th>Qlobal Tətbiqlər</th>
+              <th>Ənənəvi Metodlar</th>
+              <th class="dway-col">D-WAY</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Lokal dil dəstəyi</td>
+              <td><span class="cx">✗</span></td>
+              <td><span class="cx">✗</span></td>
+              <td class="dway-col"><span class="ck">✓</span></td>
+            </tr>
+            <tr>
+              <td>Şəbəkələşmə və dəstək (İcma)</td>
+              <td><span class="cx">✗</span></td>
+              <td><span class="cx">✗</span></td>
+              <td class="dway-col"><span class="ck">✓</span></td>
+            </tr>
+            <tr>
+              <td>Ağıllı planlama və analitika</td>
+              <td><span class="ck">✓</span></td>
+              <td><span class="cx">✗</span></td>
+              <td class="dway-col"><span class="ck">✓</span></td>
+            </tr>
+            <tr>
+              <td>Lokal tərəfdaşlarla endirim/faydalar</td>
+              <td><span class="cx">✗</span></td>
+              <td><span class="ck">✓</span></td>
+              <td class="dway-col"><span class="ck">✓</span></td>
+            </tr>
+            <tr>
+              <td>AI Kouç dəstəyi</td>
+              <td><span class="cx">✗</span></td>
+              <td><span class="cx">✗</span></td>
+              <td class="dway-col"><span class="ck">✓</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- BUSINESS MODEL -->
+  <section class="biznes" id="biznes">
+    <div class="container">
+      <div class="section-tag">Biznes Modeli</div>
+      <h2 class="section-title">Gəlir <span class="gold">axışları</span></h2>
+      <div class="biz-cards">
+        <div class="biz-card">
+          <div class="biz-icon">👤</div>
+          <div class="biz-label">B2C</div>
+          <h4>Premium İstifadəçilər</h4>
+          <p>Aylıq/illik abunəlik planı ilə tam funksionallıq. İcma görüş kartı — gələcək tədbirlər üçün.</p>
+        </div>
+        <div class="biz-card featured">
+          <div class="biz-icon">🏢</div>
+          <div class="biz-label">B2B</div>
+          <h4>Korporativ Paketlər</h4>
+          <p>Şirkətlər və qurumlarla əməkdaşlıq. İşçilərin inkişafı və vaxt idarəetməsi paketləri.</p>
+        </div>
+        <div class="biz-card">
+          <div class="biz-icon">🤝</div>
+          <div class="biz-label">Partnyorluq</div>
+          <h4>Lokal Şəbəkə</h4>
+          <p>İcma üzvlərinə endirim və faydalar təklif edən lokal tərəfdaş şəbəkəsi.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ROADMAP -->
+  <section class="roadmap" id="roadmap">
+    <div class="container">
+      <div class="section-tag">Road Map</div>
+      <h2 class="section-title">İnkişaf <span class="gold">planımız</span></h2>
+      <div class="rm-timeline">
+        <div class="rm-item" data-delay="0">
+          <div class="rm-num">01</div>
+          <div class="rm-period">0–3 ay</div>
+          <h4>MVP</h4>
+          <p>MVP-nin hazırlanması və ilkin testing mərhələsi.</p>
+          <div class="rm-status active">Davam edir</div>
+        </div>
+        <div class="rm-item" data-delay="150">
+          <div class="rm-num">02</div>
+          <div class="rm-period">3–6 ay</div>
+          <h4>İcma</h4>
+          <p>Community (icma) görüşlərinin təşkili və genişləndirilməsi.</p>
+          <div class="rm-status">Planlaşdırılır</div>
+        </div>
+        <div class="rm-item" data-delay="300">
+          <div class="rm-num">03</div>
+          <div class="rm-period">6–9 ay</div>
+          <h4>Pilot</h4>
+          <p>Pilot mərhələsinin tətbiqi və sistemin təkmilləşdirilməsi.</p>
+          <div class="rm-status">Planlaşdırılır</div>
+        </div>
+        <div class="rm-item" data-delay="450">
+          <div class="rm-num">04</div>
+          <div class="rm-period">9–12 ay</div>
+          <h4>Genişləndirmə</h4>
+          <p>Genişləndirmə və miqyaslandırma — yeni bazarlar.</p>
+          <div class="rm-status">Planlaşdırılır</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TEAM -->
+  <section class="team" id="team">
+    <div class="container">
+      <div class="section-tag">Komandamız</div>
+      <h2 class="section-title">D-Way-in arxasında<br /><span class="gold">kim durur?</span></h2>
+      <div class="team-grid">
+        <div class="team-card founder">
+          <div class="tm-avatar tm-founder">RC</div>
+          <h4>Rəşad Cəfərov</h4>
+          <div class="tm-roles">
+            <span class="tm-role gold-role">Founder</span>
+            <span class="tm-role">Project Manager</span>
+          </div>
+        </div>
+        <div class="team-card">
+          <div class="tm-avatar">NO</div>
+          <h4>Nicat Orucov</h4>
+          <div class="tm-roles">
+            <span class="tm-role gold-role">Co-Founder</span>
+            <span class="tm-role">Backend Developer</span>
+          </div>
+        </div>
+        <div class="team-card">
+          <div class="tm-avatar">GM</div>
+          <h4>Gülay Mehraliyeva</h4>
+          <div class="tm-roles">
+            <span class="tm-role">Frontend Developer</span>
+          </div>
+        </div>
+        <div class="team-card">
+          <div class="tm-avatar">AƏ</div>
+          <h4>Aybəniz Əsgərxanova</h4>
+          <div class="tm-roles">
+            <span class="tm-role">Developer</span>
+          </div>
+        </div>
+        <div class="team-card">
+          <div class="tm-avatar">TM</div>
+          <h4>Təranə Məmmədova</h4>
+          <div class="tm-roles">
+            <span class="tm-role">UX/UI Dizayner</span>
+          </div>
+        </div>
+        <div class="team-card">
+          <div class="tm-avatar">NC</div>
+          <h4>Nihad Cəfərov</h4>
+          <div class="tm-roles">
+            <span class="tm-role">Data Analyst</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DOWNLOAD -->
+  <section class="download" id="download">
+    <div class="dl-glow"></div>
+    <div class="container">
+      <div class="dl-inner">
+        <h2 class="dl-title">D-Way ilə<br /><span class="gold">inkişaf et</span></h2>
+        <p class="dl-sub">İntizam bir seçimdir — bu gün seçimini et.</p>
+        <div class="dl-btns">
+          <a href="#" class="dl-btn">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+            App Store
+          </a>
+          <a href="#" class="dl-btn">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M3.18 23.76c.3.17.64.22.99.13l12.24-7.07-2.65-2.64-10.58 9.58zm-1.46-19.84c-.15.26-.23.56-.23.89v18.38c0 .33.08.63.23.89l.08.08 10.3-10.3v-.24L1.8 3.84l-.08.08zM20.34 10.5l-2.74-1.58-3 3 3 3 2.76-1.59c.79-.45.79-1.19-.02-1.83zm-17.62 9.93L15.96 13l-2.65-2.65-10.59 9.58.04.5z"/></svg>
+            Google Play
+          </a>
+        </div>
+        <div class="dl-social">
+          <a href="https://instagram.com/dway.az" target="_blank" class="ds-link">📸 @dway.az</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-logo">D<span>-</span>way</div>
+        <div class="footer-tagline">İntizam bir seçimdir</div>
+        <div class="footer-links">
+          <a href="#features">Xüsusiyyətlər</a>
+          <a href="#community">İcma</a>
+          <a href="#team">Komanda</a>
+          <a href="#roadmap">Road Map</a>
+        </div>
+        <div class="footer-copy">© 2026 D-Way. Bütün hüquqlar qorunur.</div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
